@@ -1,245 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <link
-      href="https://fonts.googleapis.com/css?family=Vollkorn:400,400i,600,700,900&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-    <title>The Road</title>
-  </head>
-  <body>
-    <div class="container">
-      <!-- Navbar -->
-      <div class="open-navbar-icon navbar-icon center">
-        <div class="line"></div>
-        <div class="line"></div>
-        <div class="line"></div>
-      </div>
-      <div class="navbar-wrapper">
-        <nav class="navbar">
-          <div class="close-navbar-icon navbar-icon center">
-            <div class="line line-1"></div>
-            <div class="line line-2"></div>
-          </div>
-          <div class="nav-list">
-            <a href="#" class="nav-link center">Home</a>
-            <a href="#" class="nav-link center">Tours</a>
-            <a href="#" class="nav-link center">About Us</a>
-            <a href="#" class="nav-link center">Offer</a>
-            <a href="#" class="nav-link center">Contact</a>
-          </div>
-        </nav>
-      </div>
-      <!-- End of Navbar -->
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Updraft | Slowly, and up</title>
+<meta name="description" content="A balloon trips page where the balloon climbs from the trees to two thousand metres as you scroll.">
+<link rel="icon" href="img/balloon.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Updraft</a>
+  <nav aria-label="Main"><a href="#make">The flight</a><a href="#menu">Trips</a><a href="#about">The crew</a><a href="#find">Mornings</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="far" aria-hidden="true"></div>
+  <h1><span><i>Slowly,</i></span> <span><i>and up</i></span></h1>
+  <div class="prod"><img src="img/balloon.webp" alt="A yellow hot air balloon with a small basket" width="704" height="874"></div>
+  <div class="say"><p>Balloon mornings and slow trips. No engine, no hurry, very good breakfast.</p><a class="btn" href="#menu">See the trips</a></div>
+</div></section>
 
-      <!-- Header -->
-      <header class="header center">
-        <div class="header-text">
-          <h1 class="heading">Around the world</h1>
-          <p class="header-paragraph">
-            "Traveling - it leaves you speechless, then turns you into a
-            storyteller"
-          </p>
-        </div>
-        <img
-          src="images/air-balloon.png"
-          alt="Header Image"
-          class="header-image"
-        />
-        <div class="logo">
-          <h1>
-            <span class="center">t</span>
-            <span class="center">h</span>
-            <span class="center">e</span>
-            <span class="center">r</span>
-            <span class="center">o</span>
-            <span class="center">a</span>
-            <span class="center">d</span>
-          </h1>
-        </div>
-      </header>
-      <!-- End of Header -->
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><div class="sky"><i class="cl k1"></i><i class="cl k2"></i><i class="cl k3"></i><i class="cl k4"></i><i class="orb"></i><img class="trees" src="img/trees.webp" alt="" width="1220" height="620"><img class="bal" src="img/balloon.webp" alt="" width="704" height="874"><b id="alt">0 m</b></div></div>
+  <div><h2>One hour up</h2><ol id="steps">
+    <li><h3>Five in the morning</h3><p>Cold hands, hot tea, and a very big bag of air.</p></li>
+    <li><h3>Over the trees</h3><p>The ground lets go so softly that you miss it.</p></li>
+    <li><h3>Through the clouds</h3><p>White for a minute. Everybody whispers.</p></li>
+    <li><h3>Two thousand metres</h3><p>The sun is here already. It was waiting.</p></li>
+  </ol></div>
+</div></div></section>
 
-      <!-- Popular tours -->
-      <section class="popular-tours">
-        <h1 class="popular-tours-heading">The Most Popular Tours</h1>
-        <div class="cards-wrapper">
-          <div class="card">
-            <div class="front-side">
-              <img src="images/forest.jpg" alt="Forest" class="card-image" />
-              <h1 class="tour-name">The wild forest</h1>
-              <ul class="card-list">
-                <li class="card-list-item">7 days tour</li>
-                <li class="card-list-item">Up to 20 people</li>
-                <li class="card-list-item">4 tour guides</li>
-                <li class="card-list-item">Sleep in private tents</li>
-                <li class="card-list-item">Difficulty: medium</li>
-              </ul>
-              <button class="navigation-button">price &gt;&gt;</button>
-            </div>
-            <div class="back-side center">
-              <button class="navigation-button">&lt;&lt; back</button>
-              <h3 class="tour-price">$399</h3>
-              <button class="card-button">Booking</button>
-            </div>
-          </div>
-          <div class="card">
-            <div class="front-side">
-              <img src="images/river.jpg" alt="River" class="card-image" />
-              <h1 class="tour-name">Along the river</h1>
-              <ul class="card-list">
-                <li class="card-list-item">9 days tour</li>
-                <li class="card-list-item">Up to 30 people</li>
-                <li class="card-list-item">7 tour guides</li>
-                <li class="card-list-item">Sleep in private tents</li>
-                <li class="card-list-item">Difficulty: hard</li>
-              </ul>
-              <button class="navigation-button">price &gt;&gt;</button>
-            </div>
-            <div class="back-side center">
-              <button class="navigation-button">&lt;&lt; back</button>
-              <h3 class="tour-price">$499</h3>
-              <button class="card-button">Booking</button>
-            </div>
-          </div>
-          <div class="card">
-            <div class="front-side">
-              <img src="images/sea.jpg" alt="Sea" class="card-image" />
-              <h1 class="tour-name">The island beach</h1>
-              <ul class="card-list">
-                <li class="card-list-item">5 days tour</li>
-                <li class="card-list-item">Up to 40 people</li>
-                <li class="card-list-item">8 tour guides</li>
-                <li class="card-list-item">Sleep in hotel</li>
-                <li class="card-list-item">Difficulty: easy</li>
-              </ul>
-              <button class="navigation-button">price &gt;&gt;</button>
-            </div>
-            <div class="back-side center">
-              <button class="navigation-button">&lt;&lt; back</button>
-              <h3 class="tour-price">$599</h3>
-              <button class="card-button">Booking</button>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- End of Popular tours -->
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Trips</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-      <!-- Stories -->
-      <section class="stories">
-        <div class="video-container">
-          <video class="bg-video" autoplay muted loop>
-            <source src="https://i.imgur.com/eFQiGDl.mp4" type="video/mp4" />
-          </video>
-        </div>
-        <div class="stories-wrapper">
-          <div class="story-bg">
-            <div class="story">
-              <img
-                src="images/story-img-1.jpg"
-                alt="Customer image"
-                class="story-image"
-              />
-              <div class="story-text">
-                <h1 class="story-heading">
-                  These were the best days of this year
-                </h1>
-                <p class="story-paragraph">
-                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                  Architecto quas, repudiandae veritatis nam mollitia cumque
-                  distinctio, quia aperiam aliquid at consequuntur libero
-                  quisquam facilis laborum inventore repellat perspiciatis vel
-                  fugiat molestias recusandae eum necessitatibus quo possimus
-                  aspernatur? Nobis, architecto eaque.
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="story-bg">
-            <div class="story">
-              <img
-                src="images/story-img-2.jpg"
-                alt="Customer image"
-                class="story-image"
-              />
-              <div class="story-text">
-                <h1 class="story-heading">I enjoyed this great tour</h1>
-                <p class="story-paragraph">
-                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                  Architecto quas, repudiandae veritatis nam mollitia cumque
-                  distinctio, quia aperiam aliquid at consequuntur libero
-                  quisquam facilis laborum inventore repellat perspiciatis vel
-                  fugiat molestias recusandae eum necessitatibus quo possimus
-                  aspernatur? Nobis, architecto eaque.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- End of Stories -->
-
-      <!-- Contact -->
-      <section class="contact">
-        <h1 class="contact-heading">Contact Us</h1>
-        <form class="contact-form center">
-          <div class="input-group">
-            <label>Full Name *</label>
-            <input
-              type="text"
-              class="contact-input"
-              placeholder="Enter Your Name"
-            />
-          </div>
-          <div class="input-groups">
-            <div class="input-group">
-              <label>Email *</label>
-              <input
-                type="email"
-                class="contact-input"
-                placeholder="Enter Your Email"
-              />
-            </div>
-            <div class="input-group">
-              <label>Phone</label>
-              <input
-                type="text"
-                class="contact-input"
-                placeholder="Enter Phone Number"
-              />
-            </div>
-          </div>
-          <div class="input-group">
-            <label>Message</label>
-            <textarea
-              class="form-textarea"
-              placeholder="Your Message Here..."
-            ></textarea>
-          </div>
-          <input type="submit" value="Submit" class="form-btn" />
-        </form>
-      </section>
-      <!-- End of Contact -->
-
-      <!-- Footer -->
-      <footer class="footer">
-        <div class="footer-list">
-          <a href="#" class="footer-link">Home</a>
-          <a href="#" class="footer-link">Tours</a>
-          <a href="#" class="footer-link">About Us</a>
-          <a href="#" class="footer-link">Offer</a>
-          <a href="#" class="footer-link">Contact</a>
-        </div>
-        <p class="footer-paragraph">
-          Copyright &copy; CodeAndCreate All Rights Reserved
-        </p>
-      </footer>
-      <!-- End of Footer -->
-    </div>
-    <script src="script.js"></script>
-  </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Someone holds the rope</h2><p class="rise">Two pilots, one cook, and a driver who follows us through the fields and always finds us.</p><p class="rise">If the wind says no, we say no. You get another morning for free.</p></div>
+  <div class="pic2 rise"><img src="img/pines.webp" alt="A person in a hooded jacket between tall pine trees" width="640" height="425" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/hat.webp" alt="A person in a woolly hat looking at snowy hills" width="640" height="426" loading="lazy"></div>
+  <div><h2 class="rise">Bring a warm hat</h2><p class="rise">It is five degrees colder up there, except under the flame. We meet at the gate at a quarter to five.</p><p class="rise"><a class="btn" href="#menu">Choose a morning</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(24.5vw,392px)"><span style="--i:0">U</span><span style="--i:1">p</span><span style="--i:2">d</span><span style="--i:3">r</span><span style="--i:4">a</span><span style="--i:5">f</span><span style="--i:6">t</span></p><div class="wrap foot"><p>Wave, somebody is waving.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your trips</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Ask for a morning</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
